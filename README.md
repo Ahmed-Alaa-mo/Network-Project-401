@@ -51,7 +51,7 @@ Router IDs: R1 = 1.1.1.1 ... R6 = 6.6.6.6.
 
 ## How to run it
 
-1. Install GNS3 (TODO: version you used).
+1. Install GNS3 (Version : 2.2.61).
 2. Obtain a Cisco **c3725** IOS image yourself (it is not included) and create a c3725 template. Calculate an Idle-PC value.
 3. *File -> Import portable project* and choose `gns3/Project-M401.gns3project`.
 4. Start all nodes. Configs load automatically from the saved startup configs. To apply one by hand, paste the matching file from `configs/`.
@@ -60,12 +60,12 @@ Router IDs: R1 = 1.1.1.1 ... R6 = 6.6.6.6.
 
 | Member | GitHub |
 |---|---|
-| Ahmed Mustafa | @TODO |  
-| Ahmad Alaa | @TODO |  
-| Ahmed Reda | @TODO |  
+| Ahmed Mustafa | @  |  
+| Ahmad Alaa | @  |  
+| Ahmed Reda | @  |  
 | Hamad | @TODO |  
-| Mustafa Eid | @TODO |  
-| Mahmoud Emam | @TODO |  
+| Mustafa Eid | @  |  
+| Mahmoud Emam | @  |  
 
 ## Notes
 
