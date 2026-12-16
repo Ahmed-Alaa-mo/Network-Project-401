@@ -66,10 +66,11 @@ Router IDs: R1 = 1.1.1.1 ... R6 = 6.6.6.6.
 
 | Member | GitHub |
 |---|---|
-| Ahmed Mustafa | @  |  
+| Ahmed Mostafa | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/AhmedMostafa203)
+ |  
 | Ahmad Alaa | @  |  
 | Ahmed Reda | @  |  
-| Hamad | @  |  
+| Hammad Ahmed | @  |  
 | Mustafa Eid | @  |  
 | Mahmoud Emam | @  |  
 
