@@ -1,6 +1,6 @@
 # Enterprise Routing: Multi-Area OSPF + EIGRP Redistribution
 
-> Academic project for **M401** (TODO: confirm course code and name), completed by a team of six students.
+> Academic project for **CS401** , completed by a team of six students.
 
 Multi-area OSPF and EIGRP redistribution lab built in GNS3 with six Cisco c3725 routers and two VPCS hosts. It covers stub and totally stubby areas, route summarisation, and fixing routing loops and suboptimal paths when two routing domains meet at two border routers.
 
@@ -26,9 +26,16 @@ Router IDs: R1 = 1.1.1.1 ... R6 = 6.6.6.6.
 1. **Two OSPF areas + EIGRP AS 100.** R4's loopbacks use `ip ospf network point-to-point` so they are advertised as /24 instead of /32.
 2. **R6 Lo1 as an EIGRP external route** (via `redistribute connected` on R6).
 3. **Two-way redistribution** between OSPF and EIGRP, first at R3 only, then at R3 and R5.
-4. **Stub, then totally stubby** area 1. TODO: one sentence on the commands used.
+4. **Stub, then totally stubby** area 1. We configured `area 1 stub` on R2 and R4, then `area 1 stub no-summary` on the ABR (R2). This cut R4's routing table from 13 routes (normal) to 10 (stub) to 7 (totally stubby), and R4 reached the rest of the network through a default route from R2.
 5. **Summarisation at the ABR:** R2 advertises R4's four loopbacks as one route (`area 1 range 172.16.0.0 255.255.252.0`).
-6. **Two fixes for dual-border redistribution problems:** TODO: name the two methods you used and which problem each one solves (see `configs/R3.cfg` and `R5.cfg`).
+6. **Two fixes for dual-border redistribution problems** (see `configs/R3.cfg` and `configs/R5.cfg`):
+   - **Route tags with route-maps** fix *route feedback*. Routes from EIGRP get tag 100 and routes from OSPF get tag 200, and each border router denies the tag on the way back, so a route never returns to the protocol it came from.
+   - **Administrative distance** (`distance eigrp 90 100`) fixes *suboptimal routing*. It lowers the distance of EIGRP external routes from 170 to 100, below OSPF's 110. R3 and R5 then reach the EIGRP networks directly through R6 instead of through the other border router.
+  
+
+
+- Full experiment sheet with screenshots (Notion): [P2 Enterprise Routing]([PASTE-YOUR-LINK-HERE](https://app.notion.com/p/P2-Enterprise-Routing-4335a995e72c804e99f3c2dab8f5f07d?source=copy_link))
+
 
 ## Key findings
 
