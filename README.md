@@ -63,7 +63,7 @@ Router IDs: R1 = 1.1.1.1 ... R6 = 6.6.6.6.
 | Ahmed Mustafa | @  |  
 | Ahmad Alaa | @  |  
 | Ahmed Reda | @  |  
-| Hamad | @TODO |  
+| Hamad | @  |  
 | Mustafa Eid | @  |  
 | Mahmoud Emam | @  |  
 
