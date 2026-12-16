@@ -26,4 +26,6 @@ router eigrp 100
  distance eigrp 90 100
 ```
 
-TODO: in 3 to 4 sentences, explain in your own words why each fix works (you will be asked in the demo).
+**Why route tags work.** When a border router redistributes a route into the other protocol, it stamps the route with a tag: 100 for routes that came from EIGRP and 200 for routes that came from OSPF. The route-map in the opposite direction denies the tag it would meet on the way back, so a route cannot be redistributed back into the protocol it started in. This stops the loops OSPF -> EIGRP -> OSPF and EIGRP -> OSPF -> EIGRP between R3 and R5.
+
+**Why the administrative distance change works.** An EIGRP external route has a default administrative distance of 170, which is worse than OSPF's 110. Without a fix, R5 preferred the copy of 192.168.100.0/24 learned through OSPF from R3 over its direct link to R6. With `distance eigrp 90 100`, the external distance becomes 100, so it beats OSPF and R3 and R5 each reach the EIGRP networks directly through R6.
