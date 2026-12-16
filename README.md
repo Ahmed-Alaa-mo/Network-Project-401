@@ -4,7 +4,7 @@
 
 Multi-area OSPF and EIGRP redistribution lab built in GNS3 with six Cisco c3725 routers and two VPCS hosts. It covers stub and totally stubby areas, route summarisation, and fixing routing loops and suboptimal paths when two routing domains meet at two border routers.
 
-![Topology](docs/topology.png)
+![Topology](docs/topology_GNS3.png)
 
 ## Topology
 
