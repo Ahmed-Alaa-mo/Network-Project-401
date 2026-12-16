@@ -77,5 +77,5 @@ Router IDs: R1 = 1.1.1.1 ... R6 = 6.6.6.6.
 
 - AI tools used: was like a helper with us in the commands .
 - Original task description: [`docs/assignment.md`](docs/assignment.md).
-- Full experiment sheet with screenshots (Notion): [P2 Enterprise Routing]([PASTE-YOUR-LINK-HERE](https://app.notion.com/p/P2-Enterprise-Routing-4335a995e72c804e99f3c2dab8f5f07d?source=copy_link))
+- Full experiment sheet with screenshots (Notion): [P2 Enterprise Routing](https://app.notion.com/p/P2-Enterprise-Routing-4335a995e72c804e99f3c2dab8f5f07d?source=copy_link)
 
