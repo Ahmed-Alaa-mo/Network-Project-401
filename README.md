@@ -62,19 +62,17 @@ Router IDs: R1 = 1.1.1.1 ... R6 = 6.6.6.6.
 3. *File -> Import portable project* and choose `gns3/Project-M401.gns3project`.
 4. Start all nodes. Configs load automatically from the saved startup configs. To apply one by hand, paste the matching file from `configs/`.
 
+
 ## Team
 
-| Member | GitHub |
-|---|---|
-| Ahmed Mostafa | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/AhmedMostafa203) <br>
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-mostafa-abdulrahman-0149533a0)|  
-| Ahmad Alaa | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/Ahmed-Alaa-mo) <br>
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmadalaamo/) |  
-| Ahmed Reda | [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/areda04/)| 
-| Hammad Ahmed | @  |  
-| Mustafa Eid | [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mustafaeid412/) |  
-| Mahmoud Emam | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/Emam15) <br>
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mahmoud-ahmed-a92302369/)|  
+| Member | GitHub | LinkedIn |
+|:---|:---:|:---:|
+| Ahmed Mostafa | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/AhmedMostafa203) | [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-mostafa-abdulrahman-0149533a0) |
+| Ahmad Alaa | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/Ahmed-Alaa-mo) | [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmadalaamo/) |
+| Ahmed Reda | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](GITHUB_LINK) | [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/areda04/) |
+| Hammad Ahmed | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](GITHUB_LINK) | [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](LINKEDIN_LINK) |
+| Mustafa Eid | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](GITHUB_LINK) | [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mustafaeid412/) |
+| Mahmoud Emam | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/Emam15) | [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mahmoud-ahmed-a92302369/) |
 
 ## Notes
 
