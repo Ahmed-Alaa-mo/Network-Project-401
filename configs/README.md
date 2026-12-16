@@ -2,4 +2,4 @@
 
 `R1.cfg` to `R6.cfg` are the **saved startup configs** from the GNS3 project, and `PC1.vpc` / `PC2.vpc` are the VPCS startup files.
 
-TODO: state which experiment stage these files represent. As exported they have **area 1 as a normal area** and **both border routers R3 + R5 with the fixes applied** (route tags + `distance eigrp 90 100`). Check this against your project and correct this line if needed.
+The router files are the saved startup configs of the final state of the lab: area 1 is a **normal** area, redistribution runs at **both R3 and R5** with the fixes applied (route tags and `distance eigrp 90 100`), and R2 summarises R4's loopbacks with `area 1 range`. The other experiment stages are described in `scenarios/`.
