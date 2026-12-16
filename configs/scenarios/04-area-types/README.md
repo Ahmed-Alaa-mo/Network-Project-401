@@ -12,4 +12,4 @@ router ospf 1
  area 1 stub no-summary
 ```
 
-TODO: check these against what you actually typed and fix anything different. Also note whether you reloaded or just waited for adjacency to re-form.
+ 
