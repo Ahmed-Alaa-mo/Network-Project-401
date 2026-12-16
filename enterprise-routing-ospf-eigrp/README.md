@@ -53,16 +53,16 @@ TODO: 4 to 6 bullet points. Copy the most interesting results from `results/` (f
 
 ## Team
 
-| Member | GitHub | Role / what they worked on |
-|---|---|---|
-| TODO | @TODO | TODO |
-| TODO | @TODO | TODO |
-| TODO | @TODO | TODO |
-| TODO | @TODO | TODO |
-| TODO | @TODO | TODO |
-| TODO | @TODO | TODO |
+| Member | GitHub |
+|---|---|
+| Ahmed Mustafa | @TODO |  
+| Ahmad Alaa | @TODO |  
+| Ahmed Reda | @TODO |  
+| Hamad | @TODO |  
+| Mustafa Eid | @TODO |  
+| Mahmoud Emam | @TODO |  
 
 ## Notes
 
-- AI tools used: TODO (write exactly what you wrote on the results sheet, or delete this line if none).
+- AI tools used: was like a helper with us in the commands .
 - Original task description: [`docs/assignment.md`](docs/assignment.md).
