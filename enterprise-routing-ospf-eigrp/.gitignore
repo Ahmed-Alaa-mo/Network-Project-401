@@ -1,0 +1,14 @@
+# Cisco IOS images - copyrighted and huge, never commit
+*.image
+*.bin
+*.ghost
+# archives and logs
+*.rar
+*.zip
+*.log
+dynamips_*_log.txt
+dynamips_*_stdout.txt
+# OS / editor junk
+.DS_Store
+Thumbs.db
+*.swp
